@@ -3,8 +3,7 @@
 Plugin to comparing JAR files for API changes. This plugin uses IDEA packaged asm for reading class files and detecting API changes.
 
 API Comparator 0.4 screenshot:
-![http://idea-api-comparator.googlecode.com/svn/wiki/plugin-overview.png](http://idea-api-comparator.googlecode.com/svn/wiki/plugin-overview.png)
-
+![](plugin-overview.png)
 # Using #
 
 Please install it and choose API Comparator from Tools menu.
