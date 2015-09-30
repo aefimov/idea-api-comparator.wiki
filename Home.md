@@ -1,1 +1,1 @@
-Welcome to the idea-api-comparator wiki!
+Plugin to compare API for library version between JAR or classes.
